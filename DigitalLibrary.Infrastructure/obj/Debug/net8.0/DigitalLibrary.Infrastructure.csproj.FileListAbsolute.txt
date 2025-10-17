@@ -1,0 +1,17 @@
+C:\Users\JULIAN\Desktop\Tarea de desarrollo de software\DigitalLibrary.Infrastructure\bin\Debug\net8.0\DigitalLibrary.Infrastructure.deps.json
+C:\Users\JULIAN\Desktop\Tarea de desarrollo de software\DigitalLibrary.Infrastructure\bin\Debug\net8.0\DigitalLibrary.Infrastructure.runtimeconfig.json
+C:\Users\JULIAN\Desktop\Tarea de desarrollo de software\DigitalLibrary.Infrastructure\bin\Debug\net8.0\DigitalLibrary.Infrastructure.dll
+C:\Users\JULIAN\Desktop\Tarea de desarrollo de software\DigitalLibrary.Infrastructure\bin\Debug\net8.0\DigitalLibrary.Infrastructure.pdb
+C:\Users\JULIAN\Desktop\Tarea de desarrollo de software\DigitalLibrary.Infrastructure\bin\Debug\net8.0\DigitalLibrary.Domain.dll
+C:\Users\JULIAN\Desktop\Tarea de desarrollo de software\DigitalLibrary.Infrastructure\bin\Debug\net8.0\DigitalLibrary.Domain.pdb
+C:\Users\JULIAN\Desktop\Tarea de desarrollo de software\DigitalLibrary.Infrastructure\obj\Debug\net8.0\DigitalLibrary.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\JULIAN\Desktop\Tarea de desarrollo de software\DigitalLibrary.Infrastructure\obj\Debug\net8.0\DigitalLibrary.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JULIAN\Desktop\Tarea de desarrollo de software\DigitalLibrary.Infrastructure\obj\Debug\net8.0\DigitalLibrary.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\JULIAN\Desktop\Tarea de desarrollo de software\DigitalLibrary.Infrastructure\obj\Debug\net8.0\DigitalLibrary.Infrastructure.AssemblyInfo.cs
+C:\Users\JULIAN\Desktop\Tarea de desarrollo de software\DigitalLibrary.Infrastructure\obj\Debug\net8.0\DigitalLibrary.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\JULIAN\Desktop\Tarea de desarrollo de software\DigitalLibrary.Infrastructure\obj\Debug\net8.0\DigitalL.8224BFD1.Up2Date
+C:\Users\JULIAN\Desktop\Tarea de desarrollo de software\DigitalLibrary.Infrastructure\obj\Debug\net8.0\DigitalLibrary.Infrastructure.dll
+C:\Users\JULIAN\Desktop\Tarea de desarrollo de software\DigitalLibrary.Infrastructure\obj\Debug\net8.0\refint\DigitalLibrary.Infrastructure.dll
+C:\Users\JULIAN\Desktop\Tarea de desarrollo de software\DigitalLibrary.Infrastructure\obj\Debug\net8.0\DigitalLibrary.Infrastructure.pdb
+C:\Users\JULIAN\Desktop\Tarea de desarrollo de software\DigitalLibrary.Infrastructure\obj\Debug\net8.0\DigitalLibrary.Infrastructure.genruntimeconfig.cache
+C:\Users\JULIAN\Desktop\Tarea de desarrollo de software\DigitalLibrary.Infrastructure\obj\Debug\net8.0\ref\DigitalLibrary.Infrastructure.dll

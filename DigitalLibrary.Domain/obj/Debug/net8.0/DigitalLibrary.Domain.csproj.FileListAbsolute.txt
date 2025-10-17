@@ -1,0 +1,12 @@
+C:\Users\JULIAN\Desktop\Tarea de desarrollo de software\DigitalLibrary.Domain\bin\Debug\net8.0\DigitalLibrary.Domain.deps.json
+C:\Users\JULIAN\Desktop\Tarea de desarrollo de software\DigitalLibrary.Domain\bin\Debug\net8.0\DigitalLibrary.Domain.dll
+C:\Users\JULIAN\Desktop\Tarea de desarrollo de software\DigitalLibrary.Domain\bin\Debug\net8.0\DigitalLibrary.Domain.pdb
+C:\Users\JULIAN\Desktop\Tarea de desarrollo de software\DigitalLibrary.Domain\obj\Debug\net8.0\DigitalLibrary.Domain.csproj.AssemblyReference.cache
+C:\Users\JULIAN\Desktop\Tarea de desarrollo de software\DigitalLibrary.Domain\obj\Debug\net8.0\DigitalLibrary.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JULIAN\Desktop\Tarea de desarrollo de software\DigitalLibrary.Domain\obj\Debug\net8.0\DigitalLibrary.Domain.AssemblyInfoInputs.cache
+C:\Users\JULIAN\Desktop\Tarea de desarrollo de software\DigitalLibrary.Domain\obj\Debug\net8.0\DigitalLibrary.Domain.AssemblyInfo.cs
+C:\Users\JULIAN\Desktop\Tarea de desarrollo de software\DigitalLibrary.Domain\obj\Debug\net8.0\DigitalLibrary.Domain.csproj.CoreCompileInputs.cache
+C:\Users\JULIAN\Desktop\Tarea de desarrollo de software\DigitalLibrary.Domain\obj\Debug\net8.0\DigitalLibrary.Domain.dll
+C:\Users\JULIAN\Desktop\Tarea de desarrollo de software\DigitalLibrary.Domain\obj\Debug\net8.0\refint\DigitalLibrary.Domain.dll
+C:\Users\JULIAN\Desktop\Tarea de desarrollo de software\DigitalLibrary.Domain\obj\Debug\net8.0\DigitalLibrary.Domain.pdb
+C:\Users\JULIAN\Desktop\Tarea de desarrollo de software\DigitalLibrary.Domain\obj\Debug\net8.0\ref\DigitalLibrary.Domain.dll
